@@ -50,7 +50,9 @@
   <div id="envelope-overlay" class="envelope-overlay">
     <div class="envelope-header reveal-item is-revealed">
       <p class="envelope-greeting-tag">TRÂN TRỌNG KÍNH MỜI</p>
-      <h1 id="envelope-guest-name" class="envelope-guest-name"><script>(function(){try{var p=new URLSearchParams(window.location.search);var g=p.get('u')||p.get('guest')||p.get('to');if(g&&g.trim()){document.write(decodeURIComponent(g.trim()).replace(/_/g,' '));return;}}catch(e){}document.write('Quý Khách');})();</script></h1>
+      <h1 id="envelope-guest-name" class="envelope-guest-name">
+        <script>(function () { try { var p = new URLSearchParams(window.location.search); var g = p.get('u') || p.get('guest') || p.get('to'); if (g && g.trim()) { document.write(decodeURIComponent(g.trim()).replace(/_/g, ' ')); return; } } catch (e) { } document.write('Quý Khách'); })();</script>
+      </h1>
     </div>
 
     <!-- Bao thư 3D với hiệu ứng lật nắp -->
@@ -408,7 +410,7 @@
             <div class="venue-detail-item">
               <span class="icon">⏰</span>
               <div>
-                <strong>Thời gian:</strong> 11:00 - 14:00 (20.12.2026)
+                <strong>Thời gian:</strong> 10:00 - 14:00 (20.12.2026)
               </div>
             </div>
             <div class="venue-detail-item">
@@ -765,27 +767,27 @@
               <div class="guest-side-overlay"></div>
               <span class="guest-side-label">Cô dâu</span>
             </div>
-              <div class="guest-side-card active" data-value="Chú rể">
-                <img decoding="async" src="image/avatar-groom.jpg" alt="Chú rể Việt Tiến" />
-                <div class="guest-side-overlay"></div>
-                <span class="guest-side-label">Chú rể</span>
-              </div>
-                <div class="guest-side-card" data-value="Cả hai">
-                  <img decoding="async" src="image/wedding-14.jpg" alt="Cả hai" />
-                  <div class="guest-side-overlay"></div>
-                  <span class="guest-side-label">Cả hai</span>
-                </div>
-                <input type="hidden" id="wish-side" value="Chú rể" />
-              </div>
+            <div class="guest-side-card active" data-value="Chú rể">
+              <img decoding="async" src="image/avatar-groom.jpg" alt="Chú rể Việt Tiến" />
+              <div class="guest-side-overlay"></div>
+              <span class="guest-side-label">Chú rể</span>
+            </div>
+            <div class="guest-side-card" data-value="Cả hai">
+              <img decoding="async" src="image/wedding-14.jpg" alt="Cả hai" />
+              <div class="guest-side-overlay"></div>
+              <span class="guest-side-label">Cả hai</span>
+            </div>
+            <input type="hidden" id="wish-side" value="Chú rể" />
+          </div>
 
-              <!-- Nút Gửi Lời Chúc -->
-              <button type="submit" class="btn-submit-wishes">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <line x1="22" y1="2" x2="11" y2="13"></line>
-                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                </svg>
-                <span>GỬI LỜI CHÚC</span>
-              </button>
+          <!-- Nút Gửi Lời Chúc -->
+          <button type="submit" class="btn-submit-wishes">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+            <span>GỬI LỜI CHÚC</span>
+          </button>
         </form>
       </div>
 
